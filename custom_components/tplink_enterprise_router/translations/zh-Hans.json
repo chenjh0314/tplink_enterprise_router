@@ -1,0 +1,156 @@
+{
+  "title": "TP-Link 企业级路由器",
+  "config": {
+    "error": {
+      "cannot_connect": "连接失败，请检查主机地址和网络连通性",
+      "invalid_auth": "账号或密码错误",
+      "unknown": "未知错误"
+    },
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "instance_name": "实例名称",
+          "host": "登陆地址",
+          "username": "账号",
+          "password": "密码（明文或已加密均可）",
+          "update_interval": "更新间隔",
+          "syslog_event": "监听事件名称",
+          "enable_syslog_notify_event": "启用日志通知事件",
+          "enable_syslog_poll_event": "启用日志轮询事件",
+          "unique_id": "Unique ID (多个路由请勿重复)",
+          "enable_universal_event": "使用合并事件",
+          "enable_dedicated_event": "使用独立事件",
+          "enable_host_entity": "创建客户端实体",
+          "unstable_check_count": "不稳定客户端检测次数",
+          "unstable_check_time": "不稳定客户端检测时间"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "description": "",
+        "data": {
+          "instance_name": "实例名称",
+          "host": "登陆地址",
+          "username": "账号",
+          "password": "密码（明文或已加密均可）",
+          "update_interval": "更新间隔",
+          "syslog_event": "监听事件名称",
+          "enable_syslog_notify_event": "启用日志通知事件",
+          "enable_syslog_poll_event": "启用日志轮询事件",
+          "unique_id": "Unique ID (多个路由请勿重复)",
+          "enable_universal_event": "使用合并事件",
+          "enable_dedicated_event": "使用独立事件",
+          "enable_host_entity": "创建客户端实体",
+          "unstable_check_count": "不稳定客户端检测次数",
+          "unstable_check_time": "不稳定客户端检测时间"
+        }
+      }
+    }
+  },
+  "component": {
+    "tplink_enterprise_router": {
+      "event": {
+        "wireless_client_disconnected": "{client_mac} 断开连接",
+        "wireless_client_connected": "{client_mac} 成功连接 {ap_name} 的 {ap_ssid}({ap_frequency})",
+        "wireless_client_roamed": "{client_mac} 从 {previous_ap_name} 的 {previous_ap_ssid}({previous_ap_frequency}) 漫游到 {current_ap_name} 的 {current_ap_ssid}({current_ap_frequency}) "
+      },
+      "entity": {
+        "disconnected": "离线",
+        "connected": "在线"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "wireless_clients_total": {
+        "name": "无线客户端总数"
+      },
+      "wired_clients_total": {
+        "name": "有线客户端总数"
+      },
+      "clients_total": {
+        "name": "客户端总数"
+      },
+      "cpu_used": {
+        "name": "CPU 使用率"
+      },
+      "memory_used": {
+        "name": "内存使用率"
+      },
+      "wan_count": {
+        "name": "WAN 总数"
+      },
+      "wan_1_state": {
+        "name": "WAN1 状态"
+      },
+      "wan_2_state": {
+        "name": "WAN2 状态"
+      },
+      "ap_count": {
+        "name": "AP 总数"
+      },
+      "ap_online_count": {
+        "name": "AP 在线总数"
+      },
+      "ap_offline_count": {
+        "name": "AP 离线总数"
+      },
+      "ap_list": {
+        "name": "AP 列表"
+      }
+    },
+    "button": {
+      "refresh": {
+        "name": "刷新数据"
+      },
+      "reboot": {
+        "name": "重启路由"
+      },
+      "reboot_ap": {
+        "name": "重启AP"
+      },
+      "reboot_ap_and_router": {
+        "name": "重启AP和路由"
+      },
+      "turn_on_ap_light": {
+        "name": "打开所有AP指示灯"
+      },
+      "turn_off_ap_light": {
+        "name": "关闭所有AP指示灯"
+      },
+      "poe_repower_port_1": {
+        "name": "PoE端口1重新上电"
+      },
+      "poe_repower_port_2": {
+        "name": "PoE端口2重新上电"
+      },
+      "poe_repower_port_3": {
+        "name": "PoE端口3重新上电"
+      },
+      "poe_repower_port_4": {
+        "name": "PoE端口4重新上电"
+      },
+      "poe_repower_port_5": {
+        "name": "PoE端口5重新上电"
+      },
+      "poe_repower_port_6": {
+        "name": "PoE端口6重新上电"
+      },
+      "poe_repower_port_7": {
+        "name": "PoE端口7重新上电"
+      },
+      "poe_repower_port_8": {
+        "name": "PoE端口8重新上电"
+      }
+    },
+    "switch": {
+      "polling": {
+        "name": "轮询状态"
+      }
+    }
+  }
+}

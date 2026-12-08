@@ -1,0 +1,133 @@
+{
+  "title": "TP-Link Enterprise Router",
+  "config": {
+    "error": {
+      "cannot_connect": "Failed to connect. Check the host and network connectivity.",
+      "invalid_auth": "Invalid username or password",
+      "unknown": "Unexpected error"
+    },
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "instance_name": "Instance Name",
+          "host": "Host",
+          "username": "Username",
+          "password": "Password (plain or obfuscated)",
+          "update_interval": "Update Interval",
+          "enable_syslog_notify_event": "Enable Syslog Notify Event",
+          "enable_syslog_poll_event": "Enable Syslog Poll Event",
+          "unique_id": "Unique ID",
+          "enable_universal_event": "Fire Universal Event",
+          "enable_dedicated_event": "Fire Dedicated Event",
+          "enable_host_entity": "Create Host Entities",
+          "unstable_check_count": "Unstable Client Check Count",
+          "unstable_check_time": "Unstable Client Check Time"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "description": "",
+        "data": {
+          "instance_name": "Instance Name",
+          "host": "Host",
+          "username": "Username",
+          "password": "Password (plain or obfuscated)",
+          "update_interval": "Update Interval",
+          "enable_syslog_notify_event": "Enable Syslog Notify Event",
+          "enable_syslog_poll_event": "Enable Syslog Poll Event",
+          "unique_id": "Unique ID ",
+          "enable_universal_event": "Fire Universal Event",
+          "enable_dedicated_event": "Fire Dedicated Event",
+          "enable_host_entity": "Create Host Entities",
+          "unstable_check_count": "Unstable Client Check Count",
+          "unstable_check_time": "Unstable Client Check Time"
+        }
+      },
+      "syslog_config": {
+        "description": "",
+        "data": {
+          "syslog_event": "Syslog Event"
+        }
+      }
+    }
+  },
+  "component": {
+    "tplink_enterprise_router": {
+      "event": {
+        "wireless_client_disconnected": "{client_mac} disconnected",
+        "wireless_client_connected": "{client_mac} connected to {ap_name} {ap_ssid} ({ap_frequency})",
+        "wireless_client_roamed": "{client_mac} roamed {previous_ap_name} {previous_ap_ssid}({previous_ap_frequency}) to {current_ap_name} {current_ap_ssid}({current_ap_frequency}) "
+      },
+      "entity": {
+        "disconnected": "disconnected",
+        "connected": "connected"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "wireless_clients_total": {
+        "name": "Total Wireless Clients"
+      },
+      "wired_clients_total": {
+        "name": "Total Wired Clients"
+      },
+      "clients_total": {
+        "name": "Total Clients"
+      },
+      "cpu_used": {
+        "name": "CPU Used"
+      },
+      "memory_used": {
+        "name": "Memory Used"
+      },
+      "wan_count": {
+        "name": "WAN Count"
+      },
+      "wan_state": {
+        "name": "WAN State"
+      },
+      "ap_count": {
+        "name": "AP Count"
+      },
+      "ap_online_count": {
+        "name": "AP Online Count"
+      },
+      "ap_offline_count": {
+        "name": "AP Offline Count"
+      },
+      "ap_list": {
+        "name": "AP List"
+      }
+    },
+    "button": {
+      "refresh": {
+        "name": "Refresh Data"
+      },
+      "reboot": {
+        "name": "Reboot Router"
+      },
+      "reboot_ap": {
+        "name": "Reboot AP"
+      },
+      "reboot_ap_and_router": {
+        "name": "Reboot AP and Router"
+      },
+      "turn_on_ap_light": {
+        "name": "Turn On AP Light"
+      },
+      "turn_off_ap_light": {
+        "name": "Turn Off AP Light"
+      }
+    },
+    "switch": {
+      "polling": {
+        "name": "Polling"
+      }
+    }
+  }
+}
